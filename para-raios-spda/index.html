@@ -143,6 +143,13 @@ footer b{color:var(--white)}
 .outros a{font-weight:700;text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px}
 .crumb{margin:0 0 16px;font-size:.92rem}
 .crumb a{color:var(--steel)}
+
+.zap-fixo{display:none}
+@media(max-width:880px){
+.zap-fixo{display:flex;position:fixed;left:16px;right:16px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50;min-height:52px;align-items:center;justify-content:center;background:var(--amb);color:var(--navy);font-weight:800;border-radius:var(--r);text-decoration:none;box-shadow:0 4px 14px rgba(6,16,31,.35)}
+body{padding-bottom:0}
+footer{padding-bottom:92px}
+}
 </style>
 </head>
 <body>
@@ -166,7 +173,7 @@ footer b{color:var(--white)}
 <section class="pg">
   <div class="wrap">
 <h2>Condomínio e síndico</h2>
-<p>Síndico, quando olharam o para-raios do prédio pela última vez? De baixo, conexão solta e ferrugem não aparecem. A NBR 5419 pede inspeção periódica do SPDA: na maioria dos prédios, a completa é a cada 3 anos, e em alguns casos o intervalo é menor. A BJL inspeciona captação, descidas e conexões e mede o aterramento em campo. Você recebe o laudo de SPDA com ART de engenheiro eletricista, para o condomínio guardar e apresentar quando o Corpo de Bombeiros pedir.</p>
+<p>Síndico, quando olharam o para-raios do prédio pela última vez? De baixo, conexão solta e ferrugem não aparecem. A NBR 5419 pede inspeção periódica do SPDA, com intervalo que depende do tipo de edificação e do ambiente em que ela está. A BJL inspeciona captação, descidas e conexões e mede o aterramento em campo. Você recebe o laudo de SPDA com ART de engenheiro eletricista, para o condomínio guardar e apresentar quando o Corpo de Bombeiros pedir.</p>
 <p>Quando o SPDA é exigido para o prédio, o Corpo de Bombeiros pede o documento do SPDA com ART na licença. Vale fazer a inspeção antes da renovação do AVCB.</p>
 <h2>Empresa e indústria</h2>
 <p>Pôs placa solar no galpão, ampliou ou trocou o telhado? O para-raios precisa ser revisto depois de mudanças assim. A BJL faz projeto, inspeção e adequação de SPDA, conforme a NBR 5419, e a análise de risco que mostra se o seu galpão precisa de SPDA.</p>
@@ -187,6 +194,7 @@ footer b{color:var(--white)}
     <details><summary>Meu galpão precisa de SPDA?</summary><p>Depende. A análise de risco responde. O engenheiro faz a análise e diz se a sua edificação precisa.</p></details>
     <details><summary>Vocês atendem condomínios em Limeira?</summary><p>Atendemos condomínios, prédios comerciais, empresas e indústrias em Limeira e região.</p></details>
     <details><summary>Vocês fazem projeto para galpão novo?</summary><p>Sim. A BJL faz projeto de SPDA para obra nova e acompanha a execução.</p></details>
+    <p style="margin:24px 0 0"><a href="../perguntas/para-raios-spda/" style="font-weight:700;text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px">Perguntas frequentes sobre para-raios e SPDA</a></p>
   </div>
 </section>
 <section class="final">
@@ -212,5 +220,6 @@ footer b{color:var(--white)}
     <div>Limeira, SP</div>
   </div>
 </footer>
+<a class="zap-fixo" href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20para-raios%20e%20SPDA%20no%20site%20da%20BJL%20e%20quero%20falar%20com%20o%20engenheiro." rel="noopener" aria-label="Falar no WhatsApp">Falar no WhatsApp</a>
 </body>
 </html>
