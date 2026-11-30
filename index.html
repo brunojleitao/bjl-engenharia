@@ -97,12 +97,10 @@ h2{font-size:clamp(1.65rem,4.6vw,2.35rem);line-height:1.1;letter-spacing:-.02em;
 .prova .num span{color:var(--mute);max-width:26em}
 .galeria{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
 .galeria figure{margin:0;position:relative;background:var(--deep);border-radius:var(--r);overflow:hidden}
-.galeria img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
-.galeria figure.wide{grid-column:1/-1}
-.galeria figure.wide img{aspect-ratio:16/9}
-.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:.84rem;color:var(--white);background:linear-gradient(transparent,rgba(6,16,31,.88))}
-.nota{font-size:.88rem;color:var(--mute);margin:14px 0 0}
-@media(min-width:880px){.galeria{grid-template-columns:repeat(4,1fr)}.galeria figure.wide{grid-column:1/-1}.galeria figure.wide img{aspect-ratio:21/8}.galeria figure:not(.wide) img{aspect-ratio:3/4}}
+.galeria img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.galeria figure{background:none}.galeria img{border-radius:var(--r);background:var(--deep)}
+.galeria figcaption{padding:6px 2px 0;font-size:.76rem;line-height:1.3;color:var(--mute)}
+@media(min-width:880px){.galeria{grid-template-columns:repeat(4,1fr)}.galeria figcaption{font-size:.82rem}}
 
 /* area */
 .area{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -214,14 +212,25 @@ footer{padding-bottom:92px}
 <section class="prova">
   <div class="wrap">
     <div class="num"><b>Centenas</b><span>de licenças aprovadas em Limeira e região, em longa atuação no mercado do engenheiro Bruno Juliani Leitão.</span></div>
-    <h2>Obras do engenheiro</h2>
-    <p class="sec-sub">Quadros, proteções e inversores que o Bruno projetou e montou. Nomes e locais dos clientes são omitidos.</p>
+    <h2>Galeria de obras</h2>
+    <p class="sec-sub">Dezesseis obras do Bruno: solar, quadros e proteções. Nomes e locais dos clientes são omitidos.</p>
     <div class="galeria">
-      <figure class="wide"><img src="inversores-fotovoltaicos.webp" width="1200" height="675" loading="lazy" alt="Inversores fotovoltaicos de grande porte em parede de bloco, com caixas de proteção e eletrodutos alinhados"><figcaption>Inversores fotovoltaicos</figcaption></figure>
-      <figure><img src="projeto-protecao.webp" width="1024" height="1280" loading="lazy" alt="Prancha de projeto elétrico com o diagrama do quadro geral de força e luz, proteção e comando"><figcaption>Projeto de proteção</figcaption></figure>
-      <figure><img src="inversor-75kw.webp" width="720" height="1280" loading="lazy" alt="Inversor solar de 75 kW instalado em parede, com eletrodutos e caixa de proteção"><figcaption>Inversor de 75 kW</figcaption></figure>
-      <figure><img src="caixa-protecao-solar.webp" width="720" height="1280" loading="lazy" alt="Caixa de proteção de sistema solar aberta, com DPS, chave seccionadora e aterramento"><figcaption>Caixa de proteção de um sistema solar</figcaption></figure>
-      <figure><img src="inversor-residencial-2.webp" width="720" height="1280" loading="lazy" alt="Inversor solar residencial fixado na parede, com eletrodutos aparentes e caixa de proteção"><figcaption>Inversor residencial instalado</figcaption></figure>
+      <figure><img src="obras/obra-01-solar-telhado-ceramico.webp" width="600" height="450" loading="lazy" decoding="async" alt="Módulos solares em telhado cerâmico"><figcaption>Módulos solares em telhado cerâmico</figcaption></figure>
+      <figure><img src="obras/obra-02-solar-garagem-coberta.webp" width="600" height="450" loading="lazy" decoding="async" alt="Garagem coberta com módulos solares"><figcaption>Garagem coberta com módulos solares</figcaption></figure>
+      <figure><img src="obras/obra-03-solar-usina-solo.webp" width="600" height="450" loading="lazy" decoding="async" alt="Usina em solo com inversor na estrutura"><figcaption>Usina em solo com inversor na estrutura</figcaption></figure>
+      <figure><img src="obras/obra-04-solar-telhado-fibrocimento.webp" width="600" height="450" loading="lazy" decoding="async" alt="Módulos solares em telhado de fibrocimento"><figcaption>Módulos solares em telhado de fibrocimento</figcaption></figure>
+      <figure><img src="obras/obra-05-solar-cobertura-metalica-comercio.webp" width="600" height="450" loading="lazy" decoding="async" alt="Módulos solares em cobertura de comércio"><figcaption>Módulos solares em cobertura de comércio</figcaption></figure>
+      <figure><img src="obras/obra-06-inversores-parede-tecnica-industria.webp" width="600" height="450" loading="lazy" decoding="async" alt="Inversores em parede técnica de indústria"><figcaption>Inversores em parede técnica de indústria</figcaption></figure>
+      <figure><img src="obras/obra-07-inversor-e-quadro-de-protecao.webp" width="600" height="450" loading="lazy" decoding="async" alt="Inversor e quadro de proteção lado a lado"><figcaption>Inversor e quadro de proteção lado a lado</figcaption></figure>
+      <figure><img src="obras/obra-08-inversor-residencial-varanda.webp" width="600" height="450" loading="lazy" decoding="async" alt="Inversor residencial instalado em varanda"><figcaption>Inversor residencial instalado em varanda</figcaption></figure>
+      <figure><img src="obras/obra-09-inversor-e-string-box.webp" width="600" height="450" loading="lazy" decoding="async" alt="Inversor e caixa de proteção em parede"><figcaption>Inversor e caixa de proteção em parede</figcaption></figure>
+      <figure><img src="obras/obra-10-quadro-comando-contatora.webp" width="600" height="450" loading="lazy" decoding="async" alt="Quadro de comando com contatora"><figcaption>Quadro de comando com contatora</figcaption></figure>
+      <figure><img src="obras/obra-11-disjuntor-caixa-moldada.webp" width="600" height="450" loading="lazy" decoding="async" alt="Disjuntor em caixa moldada"><figcaption>Disjuntor em caixa moldada</figcaption></figure>
+      <figure><img src="obras/obra-12-disjuntor-geral-quadro-industrial.webp" width="600" height="450" loading="lazy" decoding="async" alt="Disjuntor geral em quadro industrial"><figcaption>Disjuntor geral em quadro industrial</figcaption></figure>
+      <figure><img src="obras/obra-13-prensagem-terminal.webp" width="600" height="450" loading="lazy" decoding="async" alt="Prensagem de terminal no quadro"><figcaption>Prensagem de terminal no quadro</figcaption></figure>
+      <figure><img src="obras/obra-14-aterramento-dps.webp" width="600" height="450" loading="lazy" decoding="async" alt="Condutores de proteção ligados aos DPS"><figcaption>Condutores de proteção ligados aos DPS</figcaption></figure>
+      <figure><img src="obras/obra-15-quadro-protecao-dps-novo.webp" width="600" height="450" loading="lazy" decoding="async" alt="Quadro de proteção com DPS novos"><figcaption>Quadro de proteção com DPS novos</figcaption></figure>
+      <figure><img src="obras/obra-16-dps-queimado-antes-da-troca.webp" width="600" height="450" loading="lazy" decoding="async" alt="Quadro com DPS queimado antes da troca"><figcaption>Quadro com DPS queimado antes da troca</figcaption></figure>
     </div>
   </div>
 </section>
