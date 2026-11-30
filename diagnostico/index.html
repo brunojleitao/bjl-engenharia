@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seu imóvel está em dia? Diagnóstico de licença, para-raios e NR-10 | BJL</title>
+<meta name="description" content="Diagnóstico em 1 minuto: responda 6 perguntas e veja se o imóvel provavelmente precisa de AVCB ou CLCB, para-raios, documentação NR-10 e inspeção elétrica. Resultado indicativo.">
+<link rel="canonical" href="https://brunojleitao.github.io/bjl-engenharia/diagnostico/">
+<meta name="theme-color" content="#0B1B33">
+<meta property="og:title" content="Seu imóvel está em dia? Diagnóstico de licença, para-raios e NR-10 | BJL">
+<meta property="og:description" content="Diagnóstico em 1 minuto: responda 6 perguntas e veja se o imóvel provavelmente precisa de AVCB ou CLCB, para-raios, documentação NR-10 e inspeção elétrica. Resultado indicativo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brunojleitao.github.io/bjl-engenharia/diagnostico/">
+<meta property="og:image" content="https://brunojleitao.github.io/bjl-engenharia/bruno-obra.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{--navy:#0B1B33;--deep:#06101F;--amb:#F5A623;--off:#F7F8FA;--white:#F5F7FA;--steel:#D5DCE7;--mute:#44546e;--line:#C9D2E0;--r:4px;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,"Helvetica Neue",Arial,sans-serif;color:var(--navy);background:var(--off);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--amb);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:var(--r);background:var(--amb);color:var(--navy);font-weight:800;font-size:1.02rem;text-decoration:none;border:2px solid var(--amb);transition:background .15s,transform .15s}
+.btn:hover{background:#ffb83f}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--white);border-color:#4a5f82}
+.btn.ghost:hover{border-color:var(--amb);background:transparent}
+.btn.dark{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.btn.dark:hover{background:#13294a}
+
+/* topo */
+.top{background:var(--navy);border-bottom:1px solid #1d3254}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.top svg{height:42px;width:auto;display:block}
+.top .btn{min-height:42px;padding:0 18px;font-size:.92rem}
+
+/* hero */
+.hero{background:var(--navy);color:var(--white);position:relative;overflow:hidden;padding:44px 0 56px}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#16294a 1px,transparent 1px),linear-gradient(90deg,#16294a 1px,transparent 1px);background-size:56px 56px;opacity:.45;mask-image:linear-gradient(180deg,#000 0%,transparent 85%)}
+.hero .wrap{position:relative;display:grid;gap:36px}
+h1{font-size:clamp(2.1rem,7.4vw,3.7rem);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:0 0 18px}
+.hero p.lead{font-size:1.12rem;color:var(--steel);max-width:34em;margin:0 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.carimbo{background:var(--deep);border:1px solid #3a4f73;border-left:6px solid var(--amb);border-radius:var(--r);padding:16px 18px;max-width:420px}
+.carimbo dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.9rem}
+.carimbo dt{color:#8fa0bd}
+.carimbo dd{margin:0;font-weight:700;color:var(--white);white-space:nowrap}
+.portrait{position:relative;border-radius:var(--r);overflow:hidden;max-width:420px}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.portrait .carimbo{position:absolute;left:12px;right:12px;bottom:12px;max-width:none;background:rgba(6,16,31,.92)}
+@media(min-width:880px){
+  .hero{padding:72px 0 84px}
+  .hero .wrap{grid-template-columns:1.25fr .75fr;align-items:center;gap:64px}
+  .portrait{justify-self:end;max-width:none;width:100%}
+}
+
+/* secoes */
+section{padding:64px 0}
+h2{font-size:clamp(1.65rem,4.6vw,2.35rem);line-height:1.1;letter-spacing:-.02em;font-weight:800;margin:0 0 12px;max-width:20em}
+.sec-sub{color:var(--mute);max-width:36em;margin:0 0 32px}
+
+/* pilares: linhas, nao cartoes */
+.pilares ol{list-style:none;margin:0;padding:0;border-top:2px solid var(--navy)}
+.pilares li{display:grid;gap:8px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pilares h3{font-size:1.3rem;margin:0;letter-spacing:-.01em}
+.pilares p{margin:0;color:var(--mute);max-width:40em}
+.pilares a{font-weight:700;text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px;justify-self:start;padding:6px 0}
+@media(min-width:880px){.pilares li{grid-template-columns:1fr 1.6fr 230px;gap:36px;align-items:baseline;padding:28px 0}.pilares a{justify-self:end}}
+
+/* como funciona */
+.como{background:var(--navy);color:var(--white)}
+.como h2{color:var(--white)}.como .sec-sub{color:var(--steel)}
+.passos{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:p}
+.passos li{counter-increment:p;position:relative;padding:0 0 28px 64px;border-left:0}
+.passos li::before{content:counter(p);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--amb);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:1.1rem}
+.passos li::after{content:"";position:absolute;left:21px;top:48px;bottom:4px;width:2px;background:#2b4270}
+.passos li:last-child::after{display:none}
+.passos h3{margin:2px 0 4px;font-size:1.2rem}
+.passos p{margin:0;color:var(--steel);max-width:34em}
+@media(min-width:880px){
+  .passos{grid-template-columns:repeat(4,1fr);gap:28px}
+  .passos li{padding:64px 0 0 0}
+  .passos li::before{top:0}
+  .passos li::after{left:56px;right:-28px;top:21px;bottom:auto;width:auto;height:2px}
+}
+
+/* prova */
+.prova .num{display:grid;gap:4px;margin:0 0 30px}
+.prova .num b{font-size:clamp(3.2rem,12vw,5.6rem);line-height:.95;letter-spacing:-.04em;font-weight:800}
+.prova .num span{color:var(--mute);max-width:26em}
+.galeria{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+.galeria figure{margin:0;position:relative;background:var(--deep);border-radius:var(--r);overflow:hidden}
+.galeria img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.galeria figure.wide{grid-column:1/-1}
+.galeria figure.wide img{aspect-ratio:16/9}
+.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:.84rem;color:var(--white);background:linear-gradient(transparent,rgba(6,16,31,.88))}
+.nota{font-size:.88rem;color:var(--mute);margin:14px 0 0}
+@media(min-width:880px){.galeria{grid-template-columns:repeat(4,1fr)}.galeria figure.wide{grid-column:1/-1}.galeria figure.wide img{aspect-ratio:21/8}.galeria figure:not(.wide) img{aspect-ratio:3/4}}
+
+/* area */
+.area{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area .wrap{display:grid;gap:12px}
+.area p{margin:0;max-width:38em}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:2px solid var(--navy)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;font-size:1.08rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:1.7rem;font-weight:400;color:var(--navy);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{margin:0 0 20px;color:var(--mute);max-width:44em}
+
+/* chamada final e rodape */
+.final{background:var(--navy);color:var(--white);text-align:left}
+.final h2{color:var(--white)}
+.final p{color:var(--steel);max-width:34em;margin:0 0 24px}
+footer{background:var(--deep);color:#9fb0cb;padding:34px 0 44px;font-size:.9rem}
+footer .wrap{display:grid;gap:8px}
+footer b{color:var(--white)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.pg{padding:56px 0}
+.pg .wrap{max-width:780px}
+.pg h2{margin-top:40px}
+.pg h2:first-child{margin-top:0}
+.pg p{max-width:40em}
+.pg ul{padding-left:1.2em;max-width:40em}
+.pg li{margin:6px 0}
+.hero{padding:44px 0 52px}
+.hero .wrap{display:block;max-width:var(--max)}
+.hero h1{max-width:16em}
+.media{margin:32px 0 0}
+.media video,.media img{width:100%;max-width:420px;border-radius:var(--r);background:var(--deep)}
+.media figcaption{font-size:.84rem;color:var(--mute);margin-top:8px;max-width:40em}
+.outros{background:var(--white);border-top:1px solid var(--line)}
+.outros ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.outros a{font-weight:700;text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px}
+.crumb{margin:0 0 16px;font-size:.92rem}
+.crumb a{color:var(--steel)}
+
+.zap-fixo{display:none}
+@media(max-width:880px){
+.zap-fixo{display:flex;position:fixed;left:16px;right:16px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50;min-height:52px;align-items:center;justify-content:center;background:var(--amb);color:var(--navy);font-weight:800;border-radius:var(--r);text-decoration:none;box-shadow:0 4px 14px rgba(6,16,31,.35)}
+body{padding-bottom:0}
+footer{padding-bottom:92px}
+}
+
+.dg-sec{padding:40px 0 56px;background:var(--off)}
+.dg-sec .wrap{max-width:720px}
+.dg-card{background:var(--white);border:1px solid var(--line);border-top:6px solid var(--amb);border-radius:var(--r);padding:22px 18px 24px}
+.dg-topo{font-weight:700;font-size:.92rem;color:var(--mute);margin:0 0 8px}
+.dg-bar{height:8px;background:var(--steel);border-radius:4px;overflow:hidden;margin:0 0 22px}
+.dg-bar span{display:block;height:100%;background:var(--navy);transition:width .25s}
+.dg-q{font-size:clamp(1.35rem,5.4vw,1.8rem);line-height:1.15;letter-spacing:-.01em;margin:0 0 18px;max-width:none}
+.dg-q:focus{outline:none}
+.dg-opts{display:grid;gap:10px}
+.dg-opt{font:inherit;text-align:left;width:100%;min-height:56px;padding:14px 16px;border:2px solid var(--navy);background:var(--off);color:var(--navy);border-radius:var(--r);font-weight:600;font-size:1.02rem;line-height:1.3;cursor:pointer}
+.dg-opt:hover{background:#fff}
+.dg-opt.sel{background:var(--navy);color:var(--white)}
+.dg-voltar,.dg-refazer{font:inherit;background:none;border:0;color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px;padding:14px 4px;margin-top:10px;cursor:pointer;min-height:48px}
+.dg-aviso{margin:0 0 18px;padding:12px 14px;background:var(--off);border-left:6px solid var(--amb)}
+.dg-ficha{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.dg-item{border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:var(--r);padding:14px 14px 12px;background:#fff}
+.dg-item.st-ver{border-left-color:var(--amb)}
+.dg-item.st-pen{border-left-color:var(--amb);border-left-width:10px}
+.dg-cab{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:0 0 6px}
+.dg-tag{font-size:.78rem;font-weight:800;padding:4px 9px;border-radius:3px;border:2px solid var(--navy);text-transform:uppercase;letter-spacing:.03em}
+.st-ver .dg-tag{border-color:var(--amb)}
+.st-pen .dg-tag{background:var(--amb);border-color:var(--amb);color:var(--navy)}
+.st-ok .dg-tag{background:var(--navy);color:var(--white)}
+.dg-motivo{margin:0 0 6px}
+.dg-nota{margin:0 0 6px;font-size:.88rem;color:var(--mute)}
+.dg-link{font-weight:700;font-size:.95rem;text-decoration-color:var(--amb);text-decoration-thickness:2px;text-underline-offset:4px;display:inline-block;padding:6px 0}
+.dg-rodape{font-size:.85rem;color:var(--mute);margin:16px 0 0}
+.dg-cta{display:grid;gap:4px;margin-top:18px;justify-items:start}
+.dg-cta .btn{width:100%}
+.dg-info{padding:48px 0}
+.dg-info .wrap{max-width:720px}
+.dg-info p,.dg-info li{max-width:42em}
+.dg-info ul{padding-left:1.2em}
+.dg-info li{margin:6px 0}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="BJL Engenharia Elétrica, página inicial">
+      <svg viewBox="300 290 430 270" role="img" aria-label="BJL"><title>BJL</title><path fill="#F5F7FA" fill-rule="evenodd" d="M 313.1 302.1 C 312.6 302.5, 312.7 489.8, 313.2 490.3 C 313.7 490.8, 419.3 490.7, 425 490.2 C 429.3 489.8, 432.6 489.2, 435 488.6 C 435.8 488.4, 436.9 488.1, 437.5 488 C 438.1 487.9, 439 487.6, 439.4 487.4 C 439.8 487.2, 440.2 487, 440.4 487 C 440.5 487, 441.6 486.6, 442.8 486.1 C 443.9 485.6, 445.2 485.1, 445.5 485 C 445.8 484.9, 446.7 484.5, 447.4 484.1 C 448.1 483.7, 448.9 483.3, 449.1 483.2 C 450.8 482.3, 455 479.2, 456.9 477.5 C 459.3 475.4, 462 472.3, 463.7 469.9 C 464.7 468.3, 467.5 463.1, 468.1 461.5 C 468.3 461, 468.7 460, 469 459.3 C 470.4 455.6, 471.6 450, 472 444.8 C 472.5 438.4, 472.2 428.7, 471.4 425 C 470 419.1, 469.6 417.7, 468.4 414.9 C 466.2 409.5, 462.2 404, 457.6 399.7 C 455.8 398.2, 452.9 396, 452.6 396 C 452.5 396, 451.8 395.6, 450.9 395.1 C 450.1 394.6, 448.9 394, 448.4 393.9 C 447.1 393.5, 447 392.8, 448.1 392.3 C 454.2 389.2, 459.9 381.5, 462.4 373 C 464.2 367.1, 464.8 362.6, 464.9 354.9 C 465 348.3, 464.9 345.9, 464.1 340.6 C 463.7 337.5, 462.3 332.5, 461.4 330.4 C 460.3 327.9, 458.1 323.6, 457.6 322.9 C 457.3 322.4, 457 321.9, 457 321.9 C 457 321.6, 453.5 317.2, 452.4 316.2 C 450.3 314.2, 444.9 310, 444.4 310 C 444.3 310, 443.9 309.7, 443.4 309.4 C 442.3 308.7, 437.8 306.5, 436.2 305.9 C 432.1 304.4, 427.5 303.3, 421 302.2 C 418.6 301.8, 313.6 301.7, 313.1 302.1 M 492.5 302 L 477.9 302.1 477.8 315.4 C 477.8 322.7, 477.8 328.9, 477.9 329.2 L 478 329.8 492 329.8 C 503.5 329.8, 506 329.8, 506.3 330.1 C 506.6 330.4, 506.6 343.4, 506.6 413.7 C 506.6 489.2, 506.6 497.2, 506.2 500.3 C 506 502.2, 505.6 504.1, 505.4 504.6 C 505.2 505.1, 505 505.7, 505 505.9 C 505 506.2, 504.5 507.3, 503.9 508.5 C 502.1 512.2, 498.8 515, 494.6 516.3 C 490.8 517.4, 489.4 517.5, 460 517.5 C 436.9 517.5, 432.3 517.6, 432 517.8 C 431.8 518.1, 431.8 521.9, 431.8 531.5 L 431.9 544.9 462.4 544.9 L 493 545 496.7 544.4 C 504.6 543, 510.5 540.8, 516.3 536.8 C 519.7 534.4, 525.1 528.5, 527.3 524.6 C 528.2 523, 530 519.1, 530 518.7 C 530 518.6, 530.2 518.1, 530.4 517.7 C 530.6 517.2, 530.9 516.3, 531.1 515.6 C 533.2 508.1, 533.7 505.5, 534 501.1 C 534.4 496.2, 534.3 302.3, 533.9 302.1 C 533.5 301.9, 508.7 301.9, 492.5 302 M 553.1 301.9 C 551.9 302, 550.8 302.1, 550.7 302.2 C 550.3 302.6, 550.5 329, 550.8 329.4 C 551 329.7, 552.8 329.8, 559.5 329.8 C 564.2 329.8, 568.1 329.8, 568.4 329.9 C 568.7 330, 568.8 335.4, 568.8 388.5 C 568.8 433.4, 568.8 447, 569 447.2 C 569.2 447.3, 575.3 447.3, 582.6 447.3 C 594.9 447.3, 595.9 447.3, 596.2 446.9 C 596.6 446.2, 596.7 302.4, 596.2 302.1 C 595.9 301.9, 558.3 301.8, 553.1 301.9 M 340.9 330.3 C 340.8 330.6, 340.8 360.6, 340.8 396.9 L 340.9 462.9 382 462.9 L 423.1 462.9 425.5 462.2 C 432.3 460.3, 436.4 457.9, 439.6 453.8 C 441.7 451.1, 443.5 447.1, 444 443.8 C 444.8 438.8, 444.4 428.6, 443.4 426.6 C 443.2 426.2, 443 425.7, 443 425.4 C 443 425.2, 442.6 424, 442 422.8 C 441.5 421.7, 441 420.7, 441 420.6 C 441 420.6, 440.7 420, 440.2 419.4 C 437.8 415.8, 434.3 413.2, 428.5 410.7 C 427.3 410.2, 423.8 409.3, 421.5 409 C 420.2 408.8, 410 408.6, 388.4 408.5 L 357.1 408.4 357.1 394.9 C 357 387.5, 357.1 381.3, 357.2 381.2 C 357.3 381.1, 370.3 381, 386 381 C 413.8 381, 416.7 380.9, 419.9 380.3 C 424.6 379.3, 429.5 376.1, 432.6 372 C 435.6 368.1, 436.9 362.8, 436.9 354 C 436.9 349.9, 436.8 348.6, 436.4 347.3 C 436.2 346.5, 436 345.5, 436 345.2 C 436 344.6, 435.5 343.4, 433.9 340.3 C 431.9 336.2, 426.9 332.2, 422 330.9 C 421.2 330.7, 420.2 330.4, 419.8 330.2 C 419.1 330, 408.5 329.9, 379.9 329.8 L 341 329.7 340.9 330.3"/><rect x="568.5" y="463" width="143.3" height="27.8" fill="#F5A623"/></svg>
+    </a>
+    <a class="btn" href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vi%20o%20diagn%C3%B3stico%20%22Seu%20im%C3%B3vel%20est%C3%A1%20em%20dia%3F%22%20no%20site%20da%20BJL%20e%20quero%20falar%20com%20o%20engenheiro." rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+<main>
+<div class="hero">
+  <div class="wrap">
+    <p class="crumb"><a href="../">Início</a> / Diagnóstico</p>
+    <h1>Seu imóvel está em dia? Diagnóstico em 1 minuto</h1>
+    <p class="lead">Seis perguntas rápidas sobre o imóvel. No fim, uma ficha com quatro pontos: licença do Bombeiro, para-raios, NR-10 e instalação elétrica.</p>
+  </div>
+</div>
+<section class="dg-sec" id="dg-app" hidden aria-label="Diagnóstico do imóvel">
+  <div class="wrap"><div class="dg-card" id="dg-tela" aria-live="polite"></div></div>
+</section>
+<section class="dg-info" id="dg-estatico">
+  <div class="wrap">
+    <p>O diagnóstico da BJL ajuda quem tem casa, comércio, indústria, condomínio ou local com público em Limeira e região a saber, antes de chamar um engenheiro, o que provavelmente precisa conferir. Você responde sobre o uso, a área, os andares, os funcionários, a construção e a idade da instalação elétrica. O resultado é indicativo: quem confirma o enquadramento é o engenheiro eletricista Bruno Juliani Leitão (CREA 5068903086-SP). Não pede e-mail e não dá pontuação.</p>
+    <noscript><p><strong>Este diagnóstico precisa de JavaScript.</strong> Sem ele, chame o engenheiro no <a href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vi%20o%20diagn%C3%B3stico%20%22Seu%20im%C3%B3vel%20est%C3%A1%20em%20dia%3F%22%20no%20site%20da%20BJL%20e%20quero%20falar%20com%20o%20engenheiro." rel="noopener">WhatsApp</a>.</p></noscript>
+    <h2>O que o diagnóstico confere</h2>
+    <ul>
+      <li><strong>Licença do Corpo de Bombeiros:</strong> se o imóvel provavelmente cai em AVCB ou CLCB, pela atividade, pela área e pelo número de andares. <a href="../perguntas/licenca-bombeiros/">Perguntas sobre a licença</a>.</li>
+      <li><strong>Para-raios (SPDA):</strong> se a análise de risco da NBR 5419 tende a exigir o sistema. <a href="../perguntas/para-raios-spda/">Perguntas sobre para-raios</a>.</li>
+      <li><strong>NR-10:</strong> se a norma de segurança em eletricidade se aplica à empresa e se o prontuário das instalações elétricas é provável. <a href="../perguntas/laudos-nr10/">Perguntas sobre NR-10</a>.</li>
+      <li><strong>Instalação elétrica:</strong> se vale uma inspeção de quadro, DR, DPS e aterramento, pela idade da instalação e por reformas sem projeto. <a href="../perguntas/projeto-instalacoes-eletricas/">Perguntas sobre instalação</a>.</li>
+    </ul>
+    <p>Quer ir direto ao serviço? <a href="../licenca-bombeiros/">Licença do Bombeiro</a>, <a href="../para-raios-spda/">para-raios e SPDA</a>, <a href="../laudos-nr10/">laudos e NR-10</a>, <a href="../projeto-instalacoes-eletricas/">projeto e instalações elétricas</a> ou <a href="../energia-solar/">energia solar</a>.</p>
+  </div>
+</section>
+<script>
+/*REGRAS*/
+var NS=function(v){return v==='nao_sei'};
+function licenca(r){
+  if([r.p1,r.p2,r.p3].some(NS)) return 'PRECISA_AVALIAR';                       // A0
+  if(r.p1==='res_uni') return 'PRECISA_AVALIAR';                                // A1 (dispensa a conferir)
+  if(['especial','saude_cuidado','perigoso','reuniao_acima250'].indexOf(r.p1)>=0) return 'PROVAVEL_AVCB'; // A2
+  if(r.p2==='ate750' && ['terreo','ate3'].indexOf(r.p3)>=0 &&
+     ['com_serv','refeicao','reuniao_ate250','industria','res_multi'].indexOf(r.p1)>=0) return 'PROVAVEL_CLCB'; // A3 e A6
+  if(r.p2==='750a1500' && r.p3==='terreo') return 'PRECISA_AVALIAR';            // A4
+  if(['750a1500','acima1500'].indexOf(r.p2)>=0 || r.p3==='4oumais') return 'PROVAVEL_AVCB'; // A5
+  return 'PRECISA_AVALIAR';                                                     // A7
+}
+function spda(r){
+  if(r.p1==='perigoso') return 'SPDA_PROVAVEL';                                 // B1
+  if(r.p5==='alta' || r.p3==='4oumais') return 'SPDA_PROVAVEL';                 // B2
+  if(['reuniao_acima250','especial','saude_cuidado'].indexOf(r.p1)>=0) return 'SPDA_PROVAVEL'; // B3
+  return 'AVALIAR_RISCO';                                                       // B4, B5, B6
+}
+function nr10(r){
+  if(r.p4==='nao') return 'NR10_NAO_SE_APLICA_PROVAVEL';                        // C1
+  if(r.p4==='sim_grande') return 'NR10_SE_APLICA|PIE_PROVAVEL_HOJE';            // C5
+  if(r.p4==='sim_mt') return 'NR10_SE_APLICA|PIE_PROVAVEL';                     // C4
+  if(r.p4==='sim_eletrica') return 'NR10_SE_APLICA|PIE_AVALIAR';                // C3
+  if(r.p4==='sim_simples'){                                                     // C2 (indústria com funcionários sobe para avaliar, regra C5)
+    return r.p1==='industria' ? 'NR10_SE_APLICA|PIE_AVALIAR' : 'NR10_SE_APLICA|PIE_IMPROVAVEL';
+  }
+  return 'NR10_SE_APLICA|PIE_AVALIAR';
+}
+function instalacao(r){
+  if(['acima25','reforma_sem_projeto'].indexOf(r.p6)>=0) return 'INSPECAO_RECOMENDADA_JA'; // D1
+  if(r.p6==='ate10') return 'MANUTENCAO_PERIODICA';                              // D3
+  return 'INSPECAO_RECOMENDADA';                                                 // D2, D4
+}
+/*FIM-REGRAS*/
+
+/*PERGUNTAS*/
+var PERGUNTAS=[
+ {id:'p1',t:'O que funciona no imóvel?',o:[
+  ['res_uni','Casa (uma família)','casa'],
+  ['res_multi','Condomínio residencial ou prédio de apartamentos','condomínio residencial'],
+  ['com_serv','Loja, escritório, consultório sem internação, oficina','loja, escritório ou oficina'],
+  ['refeicao','Restaurante, lanchonete, bar (sem dança)','restaurante ou bar'],
+  ['reuniao_ate250','Igreja, academia, escola, salão ou outro local com público, até 250 pessoas ao mesmo tempo','local com público até 250 pessoas'],
+  ['reuniao_acima250','Local com mais de 250 pessoas ao mesmo tempo','local com mais de 250 pessoas'],
+  ['especial','Casa noturna, salão de festas ou clube, teatro, cinema, auditório, arquibancada, evento temporário','casa noturna, salão de festas ou auditório'],
+  ['saude_cuidado','Hospital, clínica com internação, pronto-socorro, creche ou pré-escola, escola para pessoas com deficiência, asilo, hotel ou pousada grande','saúde, creche ou hotel grande'],
+  ['industria','Indústria, galpão, depósito','indústria ou galpão'],
+  ['perigoso','Posto de combustível, revenda de gás (GLP), inflamáveis, explosivos ou produtos químicos perigosos','posto, gás ou inflamáveis'],
+  ['nao_sei','Outro ou não sei','uso não informado']]},
+ {id:'p2',t:'Qual a área construída aproximada?',o:[
+  ['ate750','Até 750 m²','até 750 m²'],
+  ['750a1500','De 750 a 1.500 m²','750 a 1.500 m²'],
+  ['acima1500','Acima de 1.500 m²','acima de 1.500 m²'],
+  ['nao_sei','Não sei','área não informada']]},
+ {id:'p3',t:'Quantos andares?',o:[
+  ['terreo','Térreo (até 6 m de altura)','térreo'],
+  ['ate3','2 ou 3 andares','2 ou 3 andares'],
+  ['4oumais','4 andares ou mais (ou acima de 12 m)','4 andares ou mais'],
+  ['nao_sei','Não sei','andares não informados']]},
+ {id:'p4',t:'Tem funcionários registrados (CLT)?',o:[
+  ['nao','Não','sem funcionários'],
+  ['sim_simples','Sim, e ninguém mexe na parte elétrica (só liga e desliga)','funcionários sem serviço elétrico'],
+  ['sim_eletrica','Sim, e tem funcionário que faz manutenção ou serviço elétrico','funcionário faz serviço elétrico'],
+  ['sim_mt','Sim, e o imóvel tem cabine primária ou transformador próprio (média tensão)','cabine primária'],
+  ['sim_grande','Sim, e o imóvel tem muitas máquinas, câmaras frias ou ar-condicionado central (carga grande)','carga elétrica grande']]},
+ {id:'p5',t:'Como é a construção?',o:[
+  ['comum','Comum, no meio de outras construções da mesma altura','construção comum'],
+  ['alta','Mais alta que as vizinhas, isolada em campo aberto ou no alto de morro','construção alta ou isolada'],
+  ['metalica','Galpão ou estrutura metálica','estrutura metálica'],
+  ['solar','Tem placas solares no telhado','placas solares no telhado'],
+  ['nao_sei','Não sei','construção não informada']]},
+ {id:'p6',t:'Qual a idade da instalação elétrica?',o:[
+  ['ate10','Até 10 anos','instalação até 10 anos'],
+  ['10a25','De 10 a 25 anos','instalação de 10 a 25 anos'],
+  ['acima25','Mais de 25 anos','instalação com mais de 25 anos'],
+  ['reforma_sem_projeto','Foi reformada ou ampliada sem projeto','reformada sem projeto'],
+  ['nao_sei','Não sei','idade da instalação não informada']]}
+];
+/*FIM-PERGUNTAS*/
+
+/*FICHA*/
+var ST={ok:'Provavelmente em ordem',ver:'Verificar',pen:'Provável pendência'};
+var BASE='../perguntas/';
+function fichaLicenca(r){
+  var c=licenca(r), reason, note='', st='ver', curto;
+  if(c==='PROVAVEL_CLCB'){
+    curto='provável CLCB'; reason='Provável CLCB, o processo mais simples do Corpo de Bombeiros. Confirme se a sua licença está vigente.';
+    note='Subsolo ocupado, gás (GLP) acima de 190 kg ou estoque de inflamáveis acima de 1.000 L tiram do CLCB.';
+    if(r.p1==='industria') note+=' Em indústria, depende da carga de incêndio e do que armazena.';
+  } else if(c==='PROVAVEL_AVCB'){
+    curto='provável AVCB'; reason='Provável AVCB, a licença com vistoria do Corpo de Bombeiros. Confirme se a sua está vigente.';
+  } else {
+    curto='licença a avaliar';
+    if([r.p1,r.p2,r.p3].some(NS)) reason='Você marcou "não sei" em algum dado. O engenheiro avalia o enquadramento.';
+    else if(r.p1==='res_uni') reason='Casas costumam ser dispensadas da licença; confirme com o engenheiro.';
+    else if(r.p2==='750a1500' && r.p3==='terreo') reason='Entre 750 e 1.500 m², térreo, pode ser projeto simplificado, mas a licença provável é AVCB. O engenheiro confirma.';
+    else reason='O engenheiro avalia o enquadramento do imóvel.';
+  }
+  return {nome:'Licença do Bombeiro',cod:c,st:st,reason:reason,note:note,curto:curto,
+    href:BASE+'licenca-bombeiros/#avcb-clcb',link:'Entender AVCB e CLCB'};
+}
+function fichaSpda(r){
+  var c=spda(r), reason, st, curto, note='Se o imóvel já tem SPDA, a NBR 5419 pede inspeção periódica.';
+  if(c==='SPDA_PROVAVEL'){
+    st='pen'; curto='provável';
+    if(r.p1==='perigoso') reason='Locais com inflamáveis, gás ou explosivos quase sempre exigem SPDA; confirme.';
+    else if(r.p5==='alta'||r.p3==='4oumais') reason='Pelo porte ou pela exposição da edificação, o SPDA é provável; a análise de risco confirma.';
+    else reason='Locais com muito público ou uso especial costumam exigir SPDA; a análise de risco confirma.';
+  } else {
+    st='ver'; curto='avaliar risco';
+    if(r.p5==='metalica'||r.p5==='solar'||r.p1==='industria') reason='Galpão e telhado com placas pedem a análise de risco da NBR 5419-2.';
+    else if(r.p1==='res_uni'&&r.p5==='comum') reason='Em casa comum, normalmente não é exigido; a análise de risco confirma.';
+    else reason='A análise de risco da NBR 5419 decide se o imóvel precisa de SPDA.';
+  }
+  return {nome:'Para-raios (SPDA)',cod:c,st:st,reason:reason,note:note,curto:curto,
+    href:BASE+'para-raios-spda/#condominio-obrigado',link:'Preciso de para-raios?'};
+}
+function fichaNr10(r){
+  var c=nr10(r), reason, st, curto, note='';
+  if(c==='NR10_NAO_SE_APLICA_PROVAVEL'){
+    st='ok'; curto='provavelmente não se aplica';
+    reason='As NR valem para quem tem empregados. Se for contratar, volte aqui.';
+  } else {
+    var pie=c.split('|')[1];
+    if(pie==='PIE_IMPROVAVEL'){st='ver';curto='se aplica';reason='A NR-10 se aplica: esquema unifilar atualizado e medidas de controle. O prontuário (PIE) é improvável.';}
+    else if(pie==='PIE_AVALIAR'){st='ver';curto='se aplica, avaliar prontuário';reason='A NR-10 se aplica. Quem mexe em eletricidade precisa de treinamento e autorização, e o prontuário depende da carga instalada.';}
+    else if(pie==='PIE_PROVAVEL'){st='pen';curto='se aplica, prontuário provável';reason='A NR-10 se aplica e o prontuário (PIE) é provável, com cabine ou média tensão. Confirme caso a caso.';}
+    else {st='pen';curto='se aplica, prontuário provável';reason='A NR-10 se aplica e o prontuário (PIE) é provável hoje, para carga instalada acima de 75 kW.';}
+    note='Hoje o prontuário vale para carga instalada acima de 75 kW. Pela nova redação (Portaria MTE 737/2026), a partir de cerca de junho de 2027, vale para quem integra o SEP ou atua em média e alta tensão. O laudo é do engenheiro; quem não sabe a carga em kW só tem uma estimativa.';
+  }
+  return {nome:'NR-10',cod:c,st:st,reason:reason,note:note,curto:curto,
+    href:BASE+'laudos-nr10/#nr10-obrigatorio',link:'O laudo NR-10 é obrigatório?'};
+}
+function fichaInst(r){
+  var c=instalacao(r), reason, st, curto;
+  if(c==='INSPECAO_RECOMENDADA_JA'){st='pen';curto='inspeção recomendada já';reason='Instalação antiga ou ampliada sem projeto costuma ter cabo subdimensionado, falta de DR e de aterramento.';}
+  else if(c==='MANUTENCAO_PERIODICA'){st='ok';curto='manutenção periódica';reason='Instalação recente: mantenha a manutenção periódica.';}
+  else if(r.p6==='10a25'){st='ver';curto='inspeção recomendada';reason='Confira se tem DR, DPS e aterramento; muitas instalações dessa idade não têm.';}
+  else {st='ver';curto='inspeção recomendada';reason='Sem a idade da instalação, vale uma inspeção de quadro, DR, DPS e aterramento.';}
+  return {nome:'Instalação elétrica',cod:c,st:st,reason:reason,
+    note:'É recomendação de boa prática da BJL, não exigência de norma.',curto:curto,
+    href:BASE+'projeto-instalacoes-eletricas/#projeto-reforma',link:'Preciso de projeto para reformar?'};
+}
+/*FIM-FICHA*/
+
+/*UI*/
+(function(){
+  var app=document.getElementById('dg-app'); if(!app) return;
+  var tela=document.getElementById('dg-tela'), ans={}, i=0;
+  document.getElementById('dg-estatico').setAttribute('data-js','1');
+  app.hidden=false;
+  function el(t,c,h){var e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e;}
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function pergunta(primeira){
+    var q=PERGUNTAS[i]; tela.innerHTML='';
+    var pct=Math.round(i/PERGUNTAS.length*100);
+    var topo=el('div','dg-topo','<span>Pergunta '+(i+1)+' de '+PERGUNTAS.length+'</span>');
+    var bar=el('div','dg-bar','<span style="width:'+pct+'%"></span>');
+    bar.setAttribute('role','progressbar'); bar.setAttribute('aria-valuemin','0'); bar.setAttribute('aria-valuemax',String(PERGUNTAS.length)); bar.setAttribute('aria-valuenow',String(i));
+    var h=el('h2','dg-q',esc(q.t)); h.tabIndex=-1;
+    var ul=el('div','dg-opts'); ul.setAttribute('role','group'); ul.setAttribute('aria-label',q.t);
+    q.o.forEach(function(o){
+      var b=el('button','dg-opt',esc(o[1])); b.type='button';
+      if(ans[q.id]===o[0]){b.className+=' sel'; b.setAttribute('aria-pressed','true');}
+      b.onclick=function(){ans[q.id]=o[0]; if(i<PERGUNTAS.length-1){i++;pergunta();}else{resultado();}};
+      ul.appendChild(b);
+    });
+    tela.appendChild(topo); tela.appendChild(bar); tela.appendChild(h); tela.appendChild(ul);
+    if(i>0){var v=el('button','dg-voltar','Voltar'); v.type='button'; v.onclick=function(){i--;pergunta();}; tela.appendChild(v);}
+    if(!primeira){h.focus({preventScroll:true}); tela.scrollIntoView({block:'start'});}
+  }
+  function rotulo(q){var v=ans[q.id]; for(var k=0;k<q.o.length;k++) if(q.o[k][0]===v) return q.o[k][2]; return '';}
+  function resultado(){
+    var r={p1:ans.p1,p2:ans.p2,p3:ans.p3,p4:ans.p4,p5:ans.p5,p6:ans.p6};
+    var fs=[fichaLicenca(r),fichaSpda(r),fichaNr10(r),fichaInst(r)];
+    tela.innerHTML='';
+    var bar=el('div','dg-bar','<span style="width:100%"></span>');
+    var h=el('h2','dg-q','Ficha do seu imóvel'); h.tabIndex=-1;
+    var aviso=el('p','dg-aviso','<strong>Resultado indicativo; quem confirma é o engenheiro.</strong>');
+    aviso.setAttribute('role','note');
+    tela.appendChild(bar); tela.appendChild(h); tela.appendChild(aviso);
+    var lista=el('ol','dg-ficha');
+    fs.forEach(function(f){
+      var li=el('li','dg-item st-'+f.st);
+      li.innerHTML='<div class="dg-cab"><b>'+esc(f.nome)+'</b><span class="dg-tag">'+ST[f.st]+'</span></div>'+
+        '<p class="dg-motivo">'+esc(f.reason)+'</p>'+(f.note?'<p class="dg-nota">'+esc(f.note)+'</p>':'')+
+        '<a class="dg-link" href="'+f.href+'">'+esc(f.link)+'</a>';
+      lista.appendChild(li);
+    });
+    tela.appendChild(lista);
+    tela.appendChild(el('p','dg-rodape','Resultado provável, a partir de respostas simplificadas. O enquadramento oficial depende do projeto e da análise do engenheiro e é decidido pelo Corpo de Bombeiros. Confirme com o engenheiro.'));
+    var perfil=PERGUNTAS.map(rotulo).join(', ');
+    var res=fs.map(function(f){return f.nome.replace('Licença do Bombeiro','licença').replace('Para-raios (SPDA)','SPDA').replace('Instalação elétrica','instalação')+': '+f.curto;}).join('; ');
+    var msg='Fiz o diagnóstico no site: '+perfil+'. Resultado: '+res+'. Quero confirmar.';
+    var cta=el('div','dg-cta');
+    var a=el('a','btn','Confirmar com o engenheiro no WhatsApp'); a.href='https://wa.me/5519992461003?text='+encodeURIComponent(msg); a.rel='noopener';
+    var rf=el('button','dg-refazer','Refazer o diagnóstico'); rf.type='button'; rf.onclick=function(){ans={};i=0;pergunta();};
+    var vb=el('button','dg-voltar','Voltar à última pergunta'); vb.type='button'; vb.onclick=function(){i=PERGUNTAS.length-1;pergunta();};
+    cta.appendChild(a); cta.appendChild(rf); cta.appendChild(vb);
+    tela.appendChild(cta);
+    h.focus({preventScroll:true}); tela.scrollIntoView({block:'start'});
+  }
+  pergunta(true);
+})();
+/*FIM-UI*/
+
+</script>
+</main>
+<footer>
+  <div class="wrap">
+    <img src="../bjl-logo-escuro.svg" alt="BJL Soluções Inteligentes, Engenharia Elétrica" width="260" height="210" style="width:min(200px,60%);height:auto;margin:0 0 10px -8px">
+    <div>BJL Manutenção e Instalação Elétrica LTDA</div>
+    <div>CNPJ 63.005.258/0001-09</div>
+    <div>Responsável técnico: Bruno Juliani Leitão, engenheiro eletricista, CREA 5068903086-SP</div>
+    <div>Limeira, SP</div>
+  </div>
+</footer>
+<a class="zap-fixo" href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vi%20o%20diagn%C3%B3stico%20%22Seu%20im%C3%B3vel%20est%C3%A1%20em%20dia%3F%22%20no%20site%20da%20BJL%20e%20quero%20falar%20com%20o%20engenheiro." rel="noopener" aria-label="Falar no WhatsApp">Falar no WhatsApp</a>
+</body>
+</html>
