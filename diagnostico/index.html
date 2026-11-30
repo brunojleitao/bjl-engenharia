@@ -329,7 +329,7 @@ function fichaSpda(r){
     st='pen'; curto='provável';
     if(r.p1==='perigoso') reason='Locais com inflamáveis, gás ou explosivos quase sempre exigem SPDA; confirme.';
     else if(r.p5==='alta'||r.p3==='4oumais') reason='Pelo porte ou pela exposição da edificação, o SPDA é provável; a análise de risco confirma.';
-    else reason='Locais com muito público ou uso especial costumam exigir SPDA; a análise de risco confirma.';
+    else reason='Locais com muito público ou uso especial costumam precisar de SPDA; a análise de risco e o projeto do Bombeiro confirmam.';
   } else {
     st='ver'; curto='avaliar risco';
     if(r.p5==='metalica'||r.p5==='solar'||r.p1==='industria') reason='Galpão e telhado com placas pedem a análise de risco da NBR 5419-2.';
@@ -347,7 +347,7 @@ function fichaNr10(r){
   } else {
     var pie=c.split('|')[1];
     if(pie==='PIE_IMPROVAVEL'){st='ver';curto='se aplica';reason='A NR-10 se aplica: esquema unifilar atualizado e medidas de controle. O prontuário (PIE) é improvável.';}
-    else if(pie==='PIE_AVALIAR'){st='ver';curto='se aplica, avaliar prontuário';reason='A NR-10 se aplica. Quem mexe em eletricidade precisa de treinamento e autorização, e o prontuário depende da carga instalada.';}
+    else if(pie==='PIE_AVALIAR'){st='ver';curto='se aplica, avaliar prontuário';reason=(r.p4==='sim_eletrica'?'A NR-10 se aplica. Quem mexe em eletricidade precisa de treinamento e autorização, e o prontuário depende da carga instalada.':'A NR-10 se aplica: esquema unifilar atualizado e medidas de controle. Em indústria, o prontuário (PIE) depende da carga instalada.');}
     else if(pie==='PIE_PROVAVEL'){st='pen';curto='se aplica, prontuário provável';reason='A NR-10 se aplica e o prontuário (PIE) é provável, com cabine ou média tensão. Confirme caso a caso.';}
     else {st='pen';curto='se aplica, prontuário provável';reason='A NR-10 se aplica e o prontuário (PIE) é provável hoje, para carga instalada acima de 75 kW.';}
     note='Hoje o prontuário vale para carga instalada acima de 75 kW. Pela nova redação (Portaria MTE 737/2026), a partir de cerca de junho de 2027, vale para quem integra o SEP ou atua em média e alta tensão. O laudo é do engenheiro; quem não sabe a carga em kW só tem uma estimativa.';
