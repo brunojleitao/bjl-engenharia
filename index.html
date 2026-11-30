@@ -74,6 +74,38 @@ h2{font-size:clamp(1.65rem,4.6vw,2.35rem);line-height:1.1;letter-spacing:-.02em;
 .pilares a{font-weight:700;text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px;justify-self:start;padding:6px 0}
 @media(min-width:880px){.pilares li{grid-template-columns:1fr 1.6fr 230px;gap:36px;align-items:baseline;padding:28px 0}.pilares a{justify-self:end}}
 
+/* licenca do bombeiro e SPDA */
+.srv .wrap{display:grid;gap:32px}
+.srv .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.srv .eyebrow::before{content:"";width:28px;height:3px;background:var(--amb)}
+.srv h2{max-width:17em}
+.srv .lead{color:var(--mute);max-width:36em;margin:0 0 26px}
+.srv.claro{background:var(--white);border-top:1px solid var(--line)}
+.fatos{margin:0 0 26px;padding:0;border-top:2px solid var(--navy)}
+.fatos div{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
+.fatos dt{font-weight:800;font-size:1.02rem}
+.fatos dd{margin:0;color:var(--mute);max-width:40em}
+.etapas{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:0;counter-reset:e;border-top:2px solid var(--navy)}
+.etapas li{counter-increment:e;display:grid;align-content:start;grid-template-rows:auto auto;grid-template-columns:36px 1fr;gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+.etapas li::before{content:counter(e);grid-row:1/3;width:32px;height:32px;border-radius:50%;background:var(--amb);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:.95rem}
+.etapas b{font-size:1.02rem}
+.etapas span{color:var(--mute);grid-column:2}
+.srv .acao{display:grid;gap:10px;justify-items:start}
+.srv .acao small{color:var(--mute);font-size:.9rem;max-width:30em}
+.srv .fonte{font-size:.84rem;color:var(--mute);margin:18px 0 0;max-width:42em}
+.vid{margin:0;width:100%;max-width:280px;justify-self:center}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:var(--r);background:var(--deep);border:1px solid var(--line)}
+.vid figcaption{font-size:.74rem;color:var(--mute);margin-top:8px;line-height:1.4}
+@media(min-width:880px){
+  .srv .wrap{grid-template-columns:1fr 300px;gap:72px;align-items:start}
+  .srv.inv .wrap{grid-template-columns:300px 1fr}
+  .srv.inv .vid{order:-1}
+  .vid{max-width:300px;justify-self:end}
+  .srv.inv .vid{justify-self:start}
+  .etapas{grid-template-columns:1fr 1fr;column-gap:36px}
+}
+
+
 /* como funciona */
 .como{background:var(--navy);color:var(--white)}
 .como h2{color:var(--white)}.como .sec-sub{color:var(--steel)}
@@ -193,6 +225,54 @@ footer{padding-bottom:92px}
         <a href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vi%20o%20site%20da%20BJL%20e%20preciso%20de%20um%20laudo%2C%20NR-10%2C%20CLCB%20ou%20AVCB." rel="noopener">Falar sobre laudos e licenças</a>
       </li>
     </ol>
+  </div>
+</section>
+
+<section class="srv claro" id="bombeiro">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Licença do Bombeiro · AVCB e CLCB</p>
+      <h2>A licença do Bombeiro do seu imóvel está em dia?</h2>
+      <p class="lead">AVCB e CLCB são as licenças do Corpo de Bombeiros de São Paulo. Qual delas vale para o seu imóvel depende do tamanho, da altura e do uso.</p>
+      <dl class="fatos">
+        <div><dt>CLCB</dt><dd>Para imóvel de até 750 m² e até 3 pavimentos, sem as ocupações que a IT 42/2025 exclui, como público acima de 250 pessoas, GLP e inflamáveis acima dos limites. Sai depois da análise dos documentos.</dd></div>
+        <div><dt>AVCB</dt><dd>Para o imóvel maior ou de maior risco. Sai depois da vistoria do Corpo de Bombeiros.</dd></div>
+        <div><dt>Validade</dt><dd>3 anos para a maioria dos usos. Alguns, como boate e salão de festas, têm prazo menor.</dd></div>
+        <div><dt>Parte elétrica</dt><dd>A IT 41/2025 traz o modelo do atestado de conformidade das instalações elétricas. Quem assina é o engenheiro eletricista, com ART.</dd></div>
+      </dl>
+      <div class="acao">
+        <a class="btn" href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vim%20pela%20se%C3%A7%C3%A3o%20Licen%C3%A7a%20do%20Bombeiro%20(AVCB%2FCLCB)%20do%20site%20da%20BJL%20e%20quero%20saber%20qual%20licen%C3%A7a%20o%20meu%20im%C3%B3vel%20precisa." rel="noopener">Falar sobre a licença do Bombeiro</a>
+        <small>Diga o uso do imóvel, a área e o número de andares. Longa atuação no mercado e centenas de licenças aprovadas.</small>
+      </div>
+      <p class="fonte">Quem emite a licença é o Corpo de Bombeiros, e o enquadramento é dele. Base: Decreto Estadual 69.118/2024, IT 01/2025 e IT 42/2025.</p>
+    </div>
+    <figure class="vid"><video controls preload="none" playsinline poster="midia/poster-avcb.webp" width="1080" height="1920"><source src="midia/avcb.mp4" type="video/mp4"></video><figcaption>Animação ilustrativa. Música: "Hidden Agenda" e "Inspired", de Kevin MacLeod (incompetech.com), licença Creative Commons Atribuição 4.0.</figcaption></figure>
+  </div>
+</section>
+
+<section class="srv inv" id="spda">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Para-raios · SPDA</p>
+      <h2>Para-raios projetado pela NBR 5419.</h2>
+      <p class="lead">O SPDA recebe a descarga no alto e leva a corrente até o solo por um caminho definido, sem passar pela fiação do imóvel.</p>
+      <ol class="etapas">
+        <li><b>Captor</b><span>Fica no alto da edificação e recebe a descarga.</span></li>
+        <li><b>Descidas</b><span>Cabos, ou a própria armadura da estrutura, que levam a corrente até o aterramento.</span></li>
+        <li><b>Aterramento</b><span>Espalha a corrente no solo.</span></li>
+        <li><b>Equipotencialização e DPS</b><span>Ligam as partes metálicas entre si e seguram o surto antes dos aparelhos.</span></li>
+      </ol>
+      <dl class="fatos">
+        <div><dt>Precisa de SPDA?</dt><dd>A análise de risco da NBR 5419-2 responde, junto com o que o Bombeiro exige para o uso do imóvel. Galpão metálico e telhado com placas solares costumam pedir essa análise.</dd></div>
+        <div><dt>Para-raios atrai raio?</dt><dd>Não puxa de longe. Oferece um caminho seguro até o chão dentro da área que protege.</dd></div>
+        <div><dt>Laudo periódico</dt><dd>A inspeção do SPDA, com laudo e ART, é de 3 anos em geral, ou 1 ano com corrosão severa, explosivos, área classificada ou serviço essencial (NBR 5419-3:2026, 7.3.2). Também depois de reforma, troca de telhado ou queda de raio.</dd></div>
+      </dl>
+      <div class="acao">
+        <a class="btn" href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vim%20pela%20se%C3%A7%C3%A3o%20Para-raios%20(SPDA)%20do%20site%20da%20BJL%20e%20preciso%20de%20projeto%20ou%20laudo%20de%20SPDA%20para%20o%20meu%20im%C3%B3vel." rel="noopener">Falar sobre para-raios (SPDA)</a>
+        <small>Projeto para obra nova, reforma e condomínio, e laudo para quem já tem o sistema. Assinados pelo engenheiro, com ART.</small>
+      </div>
+    </div>
+    <figure class="vid"><video controls preload="none" playsinline poster="midia/poster-spda.webp" width="1080" height="1920"><source src="midia/spda-a.mp4" type="video/mp4"></video><figcaption>Animação ilustrativa. Música: "Hidden Agenda" e "Inspired", de Kevin MacLeod (incompetech.com), licença Creative Commons Atribuição 4.0.</figcaption></figure>
   </div>
 </section>
 
