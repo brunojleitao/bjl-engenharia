@@ -12,12 +12,21 @@
 <meta name="theme-color" content="#0B1B33">
 <meta property="og:title" content="BJL Engenharia Elétrica, Limeira">
 <meta property="og:description" content="Engenheiro com CREA e um responsável do projeto à energização.">
+<meta property="og:url" content="https://bjlengenhariaeletrica.com.br/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://bjlengenhariaeletrica.com.br/bruno-obra.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"BJL Engenharia Elétrica","areaServed":"Limeira e região, SP","address":{"@type":"PostalAddress","addressLocality":"Limeira","addressRegion":"SP","addressCountry":"BR"},"founder":{"@type":"Person","name":"Bruno Juliani Leitão","jobTitle":"Engenheiro eletricista"},"taxID":"63.005.258/0001-09"}</script>
+<meta property="og:image" content="https://bjlengenhariaeletrica.com.br/assets/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BJL Engenharia Elétrica em Limeira | Engenheiro com CREA">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BJL Engenharia Elétrica em Limeira | Engenheiro com CREA">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BJL Engenharia Elétrica em Limeira | Engenheiro com CREA">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style id="bjl-fonts">@font-face{font-family:Inter;font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/fonts/inter-latin.woff2) format("woff2")}</style>
+
 <style>
 :root{--navy:#0B1B33;--deep:#06101F;--amb:#F5A623;--off:#F7F8FA;--white:#F5F7FA;--steel:#D5DCE7;--mute:#44546e;--line:#C9D2E0;--r:4px;--max:1120px}
 *{box-sizing:border-box}
@@ -54,6 +63,7 @@ h1{font-size:clamp(2.1rem,7.4vw,3.7rem);line-height:1.04;letter-spacing:-.03em;f
 .carimbo dd{margin:0;font-weight:700;color:var(--white);white-space:nowrap}
 .portrait{position:relative;border-radius:var(--r);overflow:hidden;max-width:420px}
 .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+@media(max-width:879px){.portrait img{aspect-ratio:5/4;object-position:50% 16%}.hero{padding:32px 0 44px}.hero .wrap{gap:28px}}
 .portrait .carimbo{position:absolute;left:12px;right:12px;bottom:12px;max-width:none;background:rgba(6,16,31,.92)}
 @media(min-width:880px){
   .hero{padding:72px 0 84px}
@@ -72,7 +82,7 @@ h2{font-size:clamp(1.65rem,4.6vw,2.35rem);line-height:1.1;letter-spacing:-.02em;
 .pilares h3{font-size:1.3rem;margin:0;letter-spacing:-.01em}
 .pilares p{margin:0;color:var(--mute);max-width:40em}
 .pilares a{font-weight:700;text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px;justify-self:start;padding:6px 0}
-@media(min-width:880px){.pilares li{grid-template-columns:1fr 1.6fr 230px;gap:36px;align-items:baseline;padding:28px 0}.pilares a{justify-self:end}}
+@media(min-width:880px){.pilares li{grid-template-columns:1fr 1.6fr 230px;grid-template-areas:"t d l" "t d z";gap:10px 36px;align-items:start;padding:28px 0}.pilares h3{grid-area:t}.pilares li>p:nth-of-type(1){grid-area:d}.pilares li>p:nth-of-type(2){grid-area:l}.pilares li>a{grid-area:z;justify-self:start}}
 
 /* licenca do bombeiro e SPDA */
 .srv .wrap{display:grid;gap:32px}
@@ -167,6 +177,9 @@ footer{padding-bottom:92px}
 <meta name="author" content="BJL Soluções Inteligentes Engenharia Elétrica">
 <meta name="copyright" content="© 2026 BJL Soluções Inteligentes Engenharia Elétrica. Todos os direitos reservados.">
 <link rel="stylesheet" href="assets/bjl-extra.css">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="BJL Engenharia Elétrica">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
@@ -188,11 +201,11 @@ footer{padding-bottom:92px}
       <div class="cta">
         <a class="btn" href="https://wa.me/5519992461003?text=Ol%C3%A1!%20Vi%20o%20site%20da%20BJL%20e%20quero%20falar%20com%20o%20engenheiro." rel="noopener">Chamar no WhatsApp</a>
         <a class="btn ghost" href="#servicos">Ver o que fazemos</a>
-        <a class="btn ghost" href="diagnostico/">Seu imóvel está em dia?</a>
+        <a class="link-diag" href="diagnostico/">Seu imóvel está em dia?</a>
       </div>
     </div>
     <div class="portrait">
-      <img src="bruno-obra.webp" fetchpriority="high" width="800" height="1066" alt="Bruno Juliani Leitão, engenheiro eletricista, de capacete e cinto de segurança sobre o telhado de uma usina solar">
+      <img src="bruno-obra.webp" srcset="bruno-obra-480.webp 480w, bruno-obra.webp 800w" sizes="(min-width:880px) 44vw, 100vw" fetchpriority="high" width="800" height="1066" alt="Bruno Juliani Leitão, engenheiro eletricista, de capacete e cinto de segurança sobre o telhado de uma usina solar">
       <div class="carimbo"><dl><dt>Responsável</dt><dd>Bruno Juliani Leitão</dd><dt>Registro</dt><dd>CREA 5068903086-SP</dd><dt>Base</dt><dd>Limeira, SP</dd></dl></div>
     </div>
   </div>
@@ -260,6 +273,7 @@ footer{padding-bottom:92px}
     </div>
   </div>
 </section>
+<script src="assets/bjl-movimento.js" defer></script>
 <script src="assets/bjl-inversor.js" defer></script>
 
 <section class="srv claro" id="bombeiro">

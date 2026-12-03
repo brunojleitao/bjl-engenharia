@@ -61,3 +61,24 @@ img{user-select:none;-webkit-user-select:none}
 @media(prefers-reduced-motion:reduce){.inv-stage img{transition:none}}
 .media.wm{max-width:420px}
 .vid.wm{max-width:300px}
+
+/* ---- Rodada 1 e 2 (Lumi, 02/12/2026) ---- */
+/* Explodido ligado ao scroll: --o (0 a 1) vem de bjl-movimento.js. Sem JS ou com reduzir movimento, valem os botoes. */
+.inv-stage[data-auto] img{transition:none}
+.inv-stage[data-auto] .i-mont{opacity:calc(1 - var(--o,0));transform:scale(calc(1 + .035*var(--o,0)))}
+.inv-stage[data-auto] .i-expl{opacity:var(--o,0);transform:scale(calc(.965 + .035*var(--o,0)))}
+.inv-stage.carregando::after{content:"Carregando o 3D…";position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:.85rem;color:var(--steel);pointer-events:none;z-index:2}
+/* Entrada do topo: uma unica sequencia, so transform no titulo (nao atrasa a pintura do LCP) */
+@keyframes bjl-sobe{from{transform:translateY(14px)}to{transform:none}}
+@keyframes bjl-surge{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes bjl-foto{from{transform:scale(1.045)}to{transform:none}}
+@keyframes bjl-carimbo{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+  .hero h1{animation:bjl-sobe .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero .lead{animation:bjl-surge .6s .12s cubic-bezier(.2,.7,.2,1) both}
+  .hero .cta{animation:bjl-surge .6s .24s cubic-bezier(.2,.7,.2,1) both}
+  .portrait{overflow:hidden}
+  .portrait img{animation:bjl-foto 1.2s cubic-bezier(.2,.7,.2,1) both}
+  .portrait .carimbo{animation:bjl-carimbo .6s .55s cubic-bezier(.2,.7,.2,1) both}
+}
+.hero .cta .link-diag{align-self:center;font-weight:700;color:var(--white);text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px;padding:12px 4px}
