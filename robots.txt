@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bjlengenhariaeletrica.com.br/sitemap.xml
