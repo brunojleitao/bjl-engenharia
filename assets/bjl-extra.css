@@ -82,3 +82,13 @@ img{user-select:none;-webkit-user-select:none}
   .portrait .carimbo{animation:bjl-carimbo .6s .55s cubic-bezier(.2,.7,.2,1) both}
 }
 .hero .cta .link-diag{align-self:center;font-weight:700;color:var(--white);text-decoration:underline;text-decoration-color:var(--amb);text-decoration-thickness:3px;text-underline-offset:5px;padding:12px 4px}
+/* alvos de toque >= 44 px (revisao 12/2026) */
+.top .wrap>a:first-child{display:flex;align-items:center;min-height:44px}
+.top .btn{min-height:44px}
+.pilares a{display:inline-flex;align-items:center;min-height:44px;padding:0}
+.pilares p a{margin-right:10px}
+footer .wrap a{display:inline-block;padding:13px 0;line-height:18px}
+footer .wrap>div{line-height:1.4}
+.crumb a{display:inline-block;padding:12px 6px 12px 0}
+.outros li a{display:inline-block;padding:11px 0}
+.pg>.wrap>p>a.btn,.cta .btn{min-height:48px}
