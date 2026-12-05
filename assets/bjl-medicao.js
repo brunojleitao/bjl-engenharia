@@ -1,7 +1,7 @@
 /* BJL: medicao com consentimento (LGPD). Preencha os IDs abaixo; enquanto forem placeholders, nada carrega e nenhum aviso aparece.
    GA4: G-XXXXXXXXXX | Google Ads: AW-XXXXXXXXXX (+ rotulo de conversao do WhatsApp) | Pixel Meta: numero de 15-16 digitos. */
 (function(){
-  var CFG={ga4:'G-XXXXXXXXXX',ads:'AW-XXXXXXXXXX',adsWhatsappLabel:'',pixel:'PIXEL_ID_AQUI'};
+  var CFG={ga4:'G-NNKRX4HN3G',ads:'AW-XXXXXXXXXX',adsWhatsappLabel:'',pixel:'PIXEL_ID_AQUI'};
   var KEY='bjl_consent';
   function ok(v,re){return typeof v==='string'&&re.test(v)}
   var ID={ga4:ok(CFG.ga4,/^G-[A-Z0-9]{6,}$/)&&!/^G-X+$/.test(CFG.ga4)?CFG.ga4:'',
