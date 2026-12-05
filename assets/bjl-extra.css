@@ -92,3 +92,4 @@ footer .wrap>div{line-height:1.4}
 .crumb a{display:inline-block;padding:12px 6px 12px 0}
 .outros li a{display:inline-block;padding:11px 0}
 .pg>.wrap>p>a.btn,.cta .btn{min-height:48px}
+.vid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r);border:1px solid var(--line)}
