@@ -93,3 +93,8 @@ footer .wrap>div{line-height:1.4}
 .outros li a{display:inline-block;padding:11px 0}
 .pg>.wrap>p>a.btn,.cta .btn{min-height:48px}
 .vid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r);border:1px solid var(--line)}
+.pranchas{display:grid;gap:18px;grid-template-columns:1fr;margin:22px 0 8px}
+.pranchas figure{margin:0}
+.pranchas img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff;-webkit-user-drag:none}
+.pranchas figcaption{font-size:.85rem;color:var(--mute);margin-top:6px}
+@media(min-width:760px){.pranchas{grid-template-columns:1fr 1fr}}
