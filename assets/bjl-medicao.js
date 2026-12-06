@@ -1,5 +1,7 @@
-/* BJL: medicao com consentimento (LGPD). Preencha os IDs abaixo; enquanto forem placeholders, nada carrega e nenhum aviso aparece.
-   GA4: G-XXXXXXXXXX | Google Ads: AW-XXXXXXXXXX (+ rotulo de conversao do WhatsApp) | Pixel Meta: numero de 15-16 digitos. */
+/* BJL: medicao com consentimento (LGPD). Tudo so carrega apos "Aceitar" (GA4, Google Ads e Pixel Meta).
+   COLAR NA SEGUNDA (07/12), na linha "var CFG=" logo abaixo, so 2 valores:
+   1) ads: 'AW-XXXXXXXXXX' -> o ID do Google Ads (AW- e os numeros), sem espacos.
+   2) adsWhatsappLabel: '' -> o rotulo da conversao whatsapp_click (Ads > Metas > Conversoes > Detalhes da tag; e o trecho depois da barra em AW-123/ROTULO). */
 (function(){
   var CFG={ga4:'G-NNKRX4HN3G',ads:'AW-XXXXXXXXXX',adsWhatsappLabel:'',pixel:'1640884103794083'};
   var KEY='bjl_consent';
