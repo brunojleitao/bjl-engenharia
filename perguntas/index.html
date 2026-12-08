@@ -197,8 +197,59 @@ footer{padding-bottom:92px}
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!--menu-css--><style id="bjl-menu-css">
+.bjl-pula{position:fixed;left:8px;top:8px;z-index:80;padding:10px 14px;background:#F5A623;color:#0B1B33;font-weight:800;border-radius:4px;transform:translateY(-200%)}
+.bjl-pula:focus{transform:none}
+#conteudo:focus{outline:none}
+.bjl-rail{position:fixed;z-index:58;background:#06101F;color:#D5DCE7;font:600 15px/1.2 Inter,system-ui,sans-serif}
+.bjl-rail ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.bjl-rail a{position:relative;display:grid;grid-template-columns:64px 1fr;align-items:center;min-height:48px;color:inherit;text-decoration:none;white-space:nowrap}
+.bjl-rail a svg{justify-self:center}
+.bjl-rail a:hover,.bjl-rail a:focus-visible{color:#F5F7FA;background:#0B1B33}
+.bjl-rail a:focus-visible{outline:2px solid #F5A623;outline-offset:-2px}
+.bjl-rail a[aria-current]{color:#F5F7FA}
+.bjl-rail a[aria-current] svg{color:#F5A623}
+.bjl-rail a[aria-current]::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:0 2px 2px 0;background:#F5A623}
+.bjl-rail .bjl-wa{margin-top:10px;border-top:1px solid #1d3254;padding-top:2px}
+.bjl-menu-bt{position:fixed;z-index:59;display:grid;place-items:center;width:52px;height:52px;padding:0;border:1px solid #2b4270;border-radius:8px;background:#06101F;color:#F5F7FA;cursor:pointer}
+.bjl-menu-bt:focus-visible{outline:2px solid #F5A623;outline-offset:2px}
+.bjl-rail-fundo{position:fixed;inset:0;z-index:57;background:rgba(6,16,31,.55);opacity:0;pointer-events:none;transition:opacity .2s ease}
+@media (min-width:900px) and (hover:hover) and (pointer:fine){
+  body{padding-left:64px}
+  .bjl-rail{left:0;top:0;bottom:0;width:64px;padding:64px 0 16px;overflow:hidden;border-right:1px solid #1d3254;transition:width .2s cubic-bezier(.2,.7,.2,1),box-shadow .2s ease}
+  .bjl-rail span{opacity:0;transform:translateX(-6px);transition:opacity .15s ease,transform .2s cubic-bezier(.2,.7,.2,1)}
+  .bjl-rail:hover,.bjl-rail:focus-within,.bjl-aberto .bjl-rail{width:248px;box-shadow:12px 0 32px rgba(6,16,31,.35)}
+  .bjl-rail:hover span,.bjl-rail:focus-within span,.bjl-aberto .bjl-rail span{opacity:1;transform:none;transition-delay:.04s}
+  .bjl-menu-bt{left:6px;top:6px;border-color:transparent;background:transparent}
+  .bjl-menu-bt:hover{background:#0B1B33}
+}
+@media not all and (min-width:900px) and (hover:hover) and (pointer:fine){
+  .bjl-rail{left:0;top:0;bottom:0;width:min(300px,84vw);padding:16px 0 calc(84px + env(safe-area-inset-bottom));overflow-y:auto;border-right:1px solid #1d3254;transform:translateX(-105%);visibility:hidden;transition:transform .24s cubic-bezier(.2,.7,.2,1),visibility 0s .24s}
+  .bjl-rail a{min-height:52px}
+  .bjl-aberto .bjl-rail{transform:none;visibility:visible;transition:transform .24s cubic-bezier(.2,.7,.2,1),visibility 0s}
+  .bjl-aberto .bjl-rail-fundo{opacity:1;pointer-events:auto}
+  .bjl-menu-bt{left:12px;bottom:max(12px,env(safe-area-inset-bottom))}
+  .zap-fixo{left:76px!important}
+}
+@media (prefers-reduced-motion:reduce){.bjl-rail,.bjl-rail span,.bjl-rail-fundo{transition:none!important}}
+</style><!--/menu-css-->
 </head>
 <body>
+<!--menu--><a class="bjl-pula" href="#conteudo">Pular para o conteúdo</a>
+<button class="bjl-menu-bt" type="button" aria-expanded="false" aria-controls="bjl-rail" aria-label="Abrir o menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="bjl-rail" id="bjl-rail" aria-label="Menu principal"><ul><li><a href="../"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg><span>Início</span></a></li><li><a href="../energia-solar/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 5h15l-2 10h-11z"/><path d="M5.5 10h13M10 5l-1 10M14 5l1 10"/><path d="M12 15v4.5M8.5 19.5h7"/></svg><span>Sistema fotovoltaico</span></a></li><li><a href="../projeto-instalacoes-eletricas/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7.5v4M12 7.5v4M15 7.5v4M8.5 15.5h7"/></svg><span>Instalações</span></a></li><li><a href="../para-raios-spda/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5L5.5 13.5H11l-1 8 8.5-12H13z"/></svg><span>Projetos e SPDA</span></a></li><li><a href="../laudos-nr10/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18 6.5V21H6z"/><path d="M14 3v4h4"/><path d="M9 13.5l2 2 4-4"/></svg><span>Laudos (AVCB, NR-10)</span></a></li><li><a href="../#cidades"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Cidades</span></a></li><li><a href="../perguntas/" aria-current="page"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.7.3-1 .8-1 1.6v.4"/><path d="M12 17h.01"/></svg><span>Perguntas</span></a></li><li class="bjl-wa"><a href="https://wa.me/5519999830840?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20BJL%20e%20preciso%20de%20um%20engenheiro%20eletricista.%20Posso%20explicar%20o%20que%20preciso%3F" rel="noopener"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20.5l1.4-4.2A8.5 8.5 0 1 1 8.6 19.4z"/><path d="M9 8.8c.2 2.9 2.4 5.3 5.4 5.9l1.2-1.4-1.9-1-1 .8c-1-.5-1.9-1.4-2.4-2.4l.8-1-1-1.9z"/></svg><span>WhatsApp</span></a></li></ul></nav>
+<div class="bjl-rail-fundo"></div>
+<script>(function(){var d=document,b=d.body,bt=d.querySelector('.bjl-menu-bt'),nv=d.getElementById('bjl-rail'),mq=matchMedia('(min-width:900px) and (hover:hover) and (pointer:fine)');
+function ex(v){bt.setAttribute('aria-expanded',String(v));bt.setAttribute('aria-label',v?'Fechar o menu':'Abrir o menu')}
+function poe(v){b.classList.toggle('bjl-aberto',v);ex(v);if(v&&!mq.matches)nv.querySelector('a').focus()}
+bt.addEventListener('click',function(){poe(!b.classList.contains('bjl-aberto'))});
+d.querySelector('.bjl-rail-fundo').addEventListener('click',function(){poe(false)});
+nv.addEventListener('click',function(e){if(e.target.closest('a')&&!mq.matches)poe(false)});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.classList.contains('bjl-aberto')){poe(false);bt.focus()}});
+['mouseenter','focusin'].forEach(function(t){nv.addEventListener(t,function(){if(mq.matches)ex(true)})});
+nv.addEventListener('mouseleave',function(){if(mq.matches&&!b.classList.contains('bjl-aberto')&&!nv.contains(d.activeElement))ex(false)});
+nv.addEventListener('focusout',function(e){if(mq.matches&&!nv.contains(e.relatedTarget)&&!b.classList.contains('bjl-aberto'))ex(false)});
+})();</script><!--/menu-->
 <header class="top">
   <div class="wrap">
     <a href="../" aria-label="BJL Engenharia Elétrica, página inicial">
@@ -207,7 +258,7 @@ footer{padding-bottom:92px}
     <a class="btn" href="https://wa.me/5519999830840?text=Ol%C3%A1!%20Vi%20o%20site%20da%20BJL%20e%20quero%20falar%20com%20o%20engenheiro." rel="noopener">Falar no WhatsApp</a>
   </div>
 </header>
-<main>
+<main id="conteudo" tabindex="-1">
 <div class="hero">
   <div class="wrap">
     <p class="crumb"><a href="../">Início</a> / Perguntas e respostas</p>

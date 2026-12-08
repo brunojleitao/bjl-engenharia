@@ -1,0 +1,58 @@
+/* O caminho da energia (atos 3 a 5). Base parada sem JS; .cm-vivo liga o palco guiado pelo scroll.
+   So transform e opacity animam. Sem blur. */
+.cm{--cm-fundo:#0B1B33;--cm-fio:#AEB9CB;background:radial-gradient(120% 90% at 50% 40%,#0B1B33 55%,#081426 100%);color:#F5F7FA;padding:64px 0 24px}
+.cm .wrap{max-width:var(--max,1120px)}
+.cm-abre h2{color:#F5F7FA;max-width:20em;margin:0 0 8px}
+.cm-abre p{color:#D5DCE7;margin:0}
+.cm-ato{position:relative}
+.cm-palco{padding:40px 0}
+.cm-grade{display:grid;gap:20px}
+.cm-texto h3{font-size:clamp(1.5rem,3.6vw,2rem);line-height:1.1;letter-spacing:-.015em;font-weight:700;margin:0 0 8px;color:#F5F7FA}
+.cm-lead{color:#D5DCE7;margin:0 0 10px;max-width:36em}
+.cm-confere{font-size:15px;line-height:1.45;color:#F5F7FA;margin:0;max-width:40em}
+.cm-confere b{color:#F5A623;font-weight:600}
+.cm-chamada{margin:12px 0 0}
+.cm-chamada a{color:#F5F7FA;font-weight:600;text-decoration:underline;text-decoration-color:#F5A623;text-decoration-thickness:2px;text-underline-offset:4px;display:inline-block;min-height:44px;padding:10px 0}
+.cm-lista{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px;line-height:1.45;color:#D5DCE7}
+.cm-lista li{padding-left:16px;position:relative}
+.cm-lista li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:#F7F8FA;box-shadow:0 0 0 2px #F5A623}
+.cm-lista b{color:#F5F7FA;font-weight:600}
+.cm-obj{position:relative;width:100%;aspect-ratio:4/5;max-width:520px;margin:0 auto;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.cm-obj img,.cm-obj canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cm-obj img{-webkit-user-drag:none}
+.cm-obj canvas{opacity:0}
+.cm-rotulos{position:absolute;inset:0;pointer-events:none}
+@media (min-width:834px){
+  .cm-grade{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center;gap:40px}
+  .cm-obj{aspect-ratio:16/9;max-width:none}
+}
+
+/* ---------- palco vivo (JS ligado, movimento permitido, chave ligada) ---------- */
+.cm-vivo .cm-ato{height:250svh}
+.cm-vivo .cm-palco{position:sticky;top:0;height:100svh;padding:20px 0 calc(76px + env(safe-area-inset-bottom));box-sizing:border-box;overflow:hidden}
+.cm-vivo .cm-grade{height:100%;grid-template-rows:auto minmax(0,1fr);gap:16px}
+.cm-vivo .cm-cena{container-type:size;min-height:0;display:grid;place-items:center}
+.cm-vivo .cm-obj{width:min(100cqw,100cqh * .8);max-width:none;margin:0}
+.cm-vivo .cm-lista{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cm-vivo .cm-obj canvas{opacity:1}
+.cm-vivo .cm-obj img{visibility:hidden}
+.cm-vivo .cm-espera .cm-obj img{visibility:visible}
+.cm-vivo .cm-espera .cm-obj canvas{opacity:0}
+@media (min-width:834px){
+  .cm-vivo .cm-ato{height:230vh}
+  .cm-vivo .cm-palco{height:100vh;padding:32px 0}
+  .cm-vivo .cm-grade{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(240px,320px) minmax(0,1fr);max-width:1440px;gap:40px}
+  .cm-vivo .cm-cena{height:100%}
+  .cm-vivo .cm-obj{width:min(100cqw,100cqh * 16 / 9)}
+}
+
+/* rotulo: ponto e fio no canvas; o texto e um botao HTML preso a ancora */
+.cm-rot{position:absolute;left:0;top:0;pointer-events:auto;min-height:44px;max-width:min(200px,46cqw);box-sizing:border-box;padding:8px 12px;border:1px solid rgba(174,185,203,.35);border-radius:8px;background:rgba(8,20,38,.9);color:#F5F7FA;font:600 14px/1.4 Inter,system-ui,sans-serif;text-align:left;text-wrap:balance;opacity:0;will-change:transform,opacity;cursor:default}
+.cm-rot[aria-expanded]{cursor:pointer}
+.cm-rot[aria-expanded]::after{content:"+";margin-left:6px;color:#F5A623;font-weight:700}
+.cm-rot[aria-expanded="true"]::after{content:"\2212"}
+.cm-rot .cm-mais{display:none;font-weight:400;color:#D5DCE7;margin-top:6px}
+.cm-rot[aria-expanded="true"]{max-width:min(280px,80cqw);z-index:2}
+.cm-rot[aria-expanded="true"] .cm-mais{display:block}
+.cm-rot:focus-visible{outline:2px solid #F5A623;outline-offset:2px}
+@media (min-width:834px){.cm-rot{font-size:15px;max-width:240px}}
