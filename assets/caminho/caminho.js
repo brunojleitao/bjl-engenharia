@@ -6,14 +6,16 @@
   if (reduz.matches) return;
   var base = sec.getAttribute('data-base'), larga = window.matchMedia('(min-width:834px)');
   var pad = function (n) { return ('00' + n).slice(-3); };
+  /* trabalho nao urgente vai para o tempo ocioso do navegador */
+  var ocioso = window.requestIdleCallback ? function (f) { requestIdleCallback(f, { timeout: 1500 }); } : function (f) { setTimeout(f, 60); };
+  var atos = [], pedido = 0;
+  function quadro() { pedido = 0; atos.forEach(function (a) { if (a.perto) desenha(a); }); }
+  function agenda() { if (!pedido) pedido = requestAnimationFrame(quadro); }
 
   fetch(sec.getAttribute('data-json')).then(function (r) { return r.json(); }).then(function (cfg) {
     if (!cfg.animacao) return;
-    var atos = cfg.atos.map(monta).filter(Boolean);
+    atos = cfg.atos.map(monta).filter(Boolean);
     sec.classList.add('cm-vivo');
-    var pedido = 0;
-    function quadro() { pedido = 0; atos.forEach(function (a) { if (a.perto) desenha(a); }); }
-    function agenda() { if (!pedido) pedido = requestAnimationFrame(quadro); }
     addEventListener('scroll', agenda, { passive: true });
     addEventListener('resize', function () { atos.forEach(function (a) { a.mede = true; }); agenda(); });
     larga.addEventListener && larga.addEventListener('change', function () { atos.forEach(function (a) { a.imgs = null; a.mede = true; if (a.perto) carrega(a); }); agenda(); });
@@ -50,11 +52,17 @@
     for (i = 0; i < n; i += passo) ordem.push(i);
     if (ordem[ordem.length - 1] !== n - 1) ordem.push(n - 1);
     for (i = 0; i < n; i++) if (ordem.indexOf(i) < 0) ordem.push(i);
-    ordem.forEach(function (k) {
-      var im = new Image(); im.decoding = 'async';
-      im.onload = function () { a.ok[k] = true; if (!a.pronto) { a.pronto = true; a.el.classList.remove('cm-espera'); } if (a.perto) { a.ultimo = -1; desenha(a); } };
-      im.src = base + 'ato' + a.c.n + '/' + f + '/' + pad(k) + '.webp'; a.imgs[k] = im;
-    });
+    /* decodifica fora da thread principal (img.decode) e redesenha no proximo quadro, nunca no onload */
+    function pede(k) {
+      var im = new Image(); im.decoding = 'async'; a.imgs[k] = im;
+      im.src = base + 'ato' + a.c.n + '/' + f + '/' + pad(k) + '.webp';
+      var pronto = function () { if (a.imgs !== null && a.fmt === f) { a.ok[k] = true; if (!a.pronto) { a.pronto = true; a.el.classList.remove('cm-espera'); } if (a.perto) agenda(); } };
+      (im.decode ? im.decode() : new Promise(function (ok) { im.onload = ok; })).then(pronto, function () {});
+    }
+    var primeiros = Math.ceil(n / passo) + 1;
+    ordem.slice(0, primeiros).forEach(pede);
+    var resto = ordem.slice(primeiros);
+    (function lote() { if (!resto.length || a.fmt !== f) return; resto.splice(0, 4).forEach(pede); ocioso(lote); })();
   }
 
   function progresso(a) { var r = a.el.getBoundingClientRect(), t = r.height - innerHeight; return Math.min(1, Math.max(0, -r.top / Math.max(1, t))); }

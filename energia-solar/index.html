@@ -325,7 +325,7 @@ nv.addEventListener('focusout',function(e){if(mq.matches&&!nv.contains(e.related
     </div>
   </div>
 </section>
-<script src="../assets/caminho/caminho.js" defer></script>
+<script>/* o JS do 3D so baixa quando a secao chega perto da tela */(function(){var s=document.querySelector('.cm');if(!s||matchMedia('(prefers-reduced-motion: reduce)').matches)return;function vai(){var j=document.createElement('script');j.src='../assets/caminho/caminho.js';document.body.appendChild(j)}function ocio(){window.requestIdleCallback?requestIdleCallback(vai,{timeout:2000}):setTimeout(vai,200)}if(!window.IntersectionObserver)return ocio();var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();ocio()}},{rootMargin:'800px 0px'});io.observe(s)})();</script>
 <!--/caminho-->
 <section class="inv-sec" id="inversor">
   <div class="wrap">
