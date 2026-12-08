@@ -98,3 +98,6 @@ footer .wrap>div{line-height:1.4}
 .pranchas img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff;-webkit-user-drag:none}
 .pranchas figcaption{font-size:.85rem;color:var(--mute);margin-top:6px}
 @media(min-width:760px){.pranchas{grid-template-columns:1fr 1fr}}
+
+/* Celular: a barra fixa de WhatsApp substitui o botao do topo (sem dois botoes iguais na tela) */
+@media(max-width:480px){body:has(.zap-fixo) header.top .btn{display:none}}
