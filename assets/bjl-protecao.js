@@ -12,7 +12,7 @@
     var s=document.querySelectorAll('.inv-stage');for(i=0;i<s.length;i++)s[i].classList.add('wm');
     var ft=document.querySelector('footer .wrap');
     if(ft&&!ft.querySelector('.copy-rodape')){var d=document.createElement('div');d.className='copy-rodape';
-      d.textContent='© 2026 BJL Soluções Inteligentes Engenharia Elétrica. Todos os direitos reservados. Reprodução proibida (Lei 9.610/98).';ft.appendChild(d)}
+      d.textContent='© 2026 BJL Engenharia Elétrica. Todos os direitos reservados. Reprodução proibida (Lei 9.610/98).';ft.appendChild(d)}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',aplica);else aplica();
   window.addEventListener('load',aplica);
