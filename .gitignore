@@ -1,0 +1,20 @@
+# Seguranca BJL: nada disto pode ir para o repositorio publico
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*secret*
+*segredo*
+*senha*
+*token*
+*credential*
+node_modules/
+*.bak
+*.zip
+*.map
+*.log
+.DS_Store
+Thumbs.db
+_build/
